@@ -5,9 +5,6 @@ If you are installing Python for the first time, make sure that
 1. Python is added to PATH (it'll be a checkbox in the installer)
 2. `pip` is installed
 After installation, check if these two options were selected by going to the terminal (CMD on Windows) and first enter the command `pip` and then `python test`. If you get any "is not recognized" errors, you did not install Python correctly and should try again (you'll have to go to Add or Remove Programs and click modify under Python 3.x.y).
-3. Make sure Python scripts folder is on PATH
- - Use command `where python` and copy the path to the directory of `python.exe`. For me this was `C:\Users\maste\AppData\Local\Programs\Python\Python36\`.
- - Open up File Explorer -> Ctrl + L -> Ctrl + V -> Enter -> Go into `Scripts` -> Win + R -> Enter `rundll32 sysdm.cpl,EditEnvironmentVariables` -> Click PATH for User or System variables and then Edit... -> Go back to File Explorer -> Ctrl + L -> Ctrl + C -> Click New for `Edit environment variable` -> Paste the path into the entry -> Press OK.
 
 ## Setting up 
 1. Clone this repository using `git`, a git GUI, or you can download the [master branch](https://github.com/elibroftw/music-caster/archive/master.zip). If you did the latter, you will need to unzip it.
@@ -17,6 +14,9 @@ After installation, check if these two options were selected by going to the ter
 5. If you want to run the program you enter `python music_caster.py`.
 
 ## Building
+Make sure Python scripts folder is on PATH
+ - Use command `where python` and copy the path to the directory of `python.exe`. For me this was `C:\Users\maste\AppData\Local\Programs\Python\Python36\`.
+ - Open up File Explorer -> Ctrl + L -> Ctrl + V -> Enter -> Go into `Scripts` -> Win + R -> Enter `rundll32 sysdm.cpl,EditEnvironmentVariables` -> Click PATH for User or System variables and then Edit... -> Go back to File Explorer -> Ctrl + L -> Ctrl + C -> Click New for `Edit environment variable` -> Paste the path into the entry -> Press OK.
 - `python build.py` (builds an MC executable and auto-launch it after the build process is complete)
 - `python build.py --debug` (this runs MC as if its a console application)
 - `python build.py --nostart` (this disabled the launching of MC after the build process is complete)
