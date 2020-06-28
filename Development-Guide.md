@@ -1,0 +1,24 @@
+Music Caster was made using Python. [Python 3.6.8](https://www.python.org/ftp/python/3.6.8/) (if on Windows click "Windows x86-64 executable installer") is what I use but any version greater than or equal to 3.6.8 will work.
+
+## Python Installation
+If you are installing Python for the first time, make sure that
+1. Python is added to PATH (it'll be a checkbox in the installer)
+2. `pip` is installed
+After installation, check if these two options were selected by going to the terminal (CMD on Windows) and first enter the command `pip` and then `python test`. If you get any "is not recognized" errors, you did not install Python correctly and should try again (you'll have to go to Add or Remove Programs and click modify under Python 3.x.y).
+
+## Setting up 
+1. Clone this repository using `git`, a git GUI, or you can download the [master branch](https://github.com/elibroftw/music-caster/archive/master.zip). If you did the latter, you will need to unzip it.
+2. Go into the `music-caster` directory.
+3. Open up a command prompt within this directory. The way I do this on Windows is `Ctrl + L` -> `cmd` -> Enter.
+4. Enter the command `pip install -r requirements.txt`.
+5. If you want to run the program you enter `python music_caster.py`.
+
+## Building
+- `python build.py` (builds an MC executable and auto-launch it after the build process is complete)
+- `python build.py --debug` (this runs MC as if its a console application)
+- `python build.py --nostart` (this disabled the launching of MC after the build process is complete)
+- `python build.py --debug --nostart`
+
+You will most likely see "WARNING: could not create an installer" when building.
+You can ignore this if you don't plan to create the setup installer yourself. 
+If you do want to create the setup installer, you will need to install [Inno Setup](https://jrsoftware.org/isdl.php) and make sure that the installation folder is added to PATH before building again.
