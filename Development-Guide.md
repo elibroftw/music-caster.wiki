@@ -14,9 +14,11 @@ After installation, check if these two options were selected by going to the ter
 5. If you want to run the program you enter `python music_caster.py`.
 
 ## Building
-Make sure Python scripts folder is on PATH (see if you can use the command `pyinstaller`)
- - Use command `where python` and copy the path to the directory of `python.exe`. For me this was `C:\Users\maste\AppData\Local\Programs\Python\Python36\`.
+Try to have the Python scripts folder on PATH (see if you can use the command `pyinstaller`)
+- This is not a big deal as the build script will use the path to pyinstaller.exe instead
+ - Use the command `where python` and copy the path to the directory of `python.exe`. For me this was `C:\Users\maste\AppData\Local\Programs\Python\Python36\`.
  - Open up File Explorer -> Ctrl + L -> Ctrl + V -> Enter -> Go into `Scripts` -> Win + R -> Enter `rundll32 sysdm.cpl,EditEnvironmentVariables` -> Click PATH for User or System variables and then Edit... -> Go back to File Explorer -> Ctrl + L -> Ctrl + C -> Click New for `Edit environment variable` -> Paste the path into the entry -> Press OK.
+
 
 - `python build.py` (builds an MC executable and auto-launch it after the build process is complete)
 - `python build.py --debug` (this runs MC as if its a console application)
