@@ -14,7 +14,7 @@ After installation, check if these two options were selected by going to the ter
 5. If you want to run the program you enter `python music_caster.py`.
 
 ## Building
-Make sure Python scripts folder is on PATH
+Make sure Python scripts folder is on PATH (test by using the command `pyinstaller`)
  - Use command `where python` and copy the path to the directory of `python.exe`. For me this was `C:\Users\maste\AppData\Local\Programs\Python\Python36\`.
  - Open up File Explorer -> Ctrl + L -> Ctrl + V -> Enter -> Go into `Scripts` -> Win + R -> Enter `rundll32 sysdm.cpl,EditEnvironmentVariables` -> Click PATH for User or System variables and then Edit... -> Go back to File Explorer -> Ctrl + L -> Ctrl + C -> Click New for `Edit environment variable` -> Paste the path into the entry -> Press OK.
 
