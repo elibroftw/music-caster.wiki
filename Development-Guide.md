@@ -5,6 +5,9 @@ If you are installing Python for the first time, make sure that
 1. Python is added to PATH (it'll be a checkbox in the installer)
 2. `pip` is installed
 After installation, check if these two options were selected by going to the terminal (CMD on Windows) and first enter the command `pip` and then `python test`. If you get any "is not recognized" errors, you did not install Python correctly and should try again (you'll have to go to Add or Remove Programs and click modify under Python 3.x.y).
+3. Make sure Python scripts folder is on PATH
+ - Use command `where python` and copy the path to the directory of `python.exe`. For me this was `C:\Users\maste\AppData\Local\Programs\Python\Python36\`.
+ - Open Up File Explorer -> Ctrl + L -> Ctrl + V -> Enter -> Go into Scripts -> Ctrl + L -> Ctrl + C -> Win + R -> `rundll32 sysdm.cpl,EditEnvironmentVariables` -> Click PATH for User or System variables and then Edit... -> Click New -> Ctrl + V -> Ok.
 
 ## Setting up 
 1. Clone this repository using `git`, a git GUI, or you can download the [master branch](https://github.com/elibroftw/music-caster/archive/master.zip). If you did the latter, you will need to unzip it.
