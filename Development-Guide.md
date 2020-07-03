@@ -20,10 +20,10 @@ Try to have the Python scripts folder on PATH (see if you can use the command `p
  - Open up File Explorer -> Ctrl + L -> Ctrl + V -> Enter -> Go into `Scripts` -> Win + R -> Enter `rundll32 sysdm.cpl,EditEnvironmentVariables` -> Click PATH for User or System variables and then Edit... -> Go back to File Explorer -> Ctrl + L -> Ctrl + C -> Click New for `Edit environment variable` -> Paste the path into the entry -> Press OK.
 
 
-- `python build.py` (builds an MC executable and auto-launch it after the build process is complete)
-- `python build.py --debug` (this runs MC as if its a console application)
-- `python build.py --nostart` (this disabled the launching of MC after the build process is complete)
-- `python build.py --debug --nostart`
+- `build` (builds an MC executable and auto-launch it after the build process is complete)
+- `build --debug` (this runs MC as if its a console application)
+- `build --nostart` (this disabled the launching of MC after the build process is complete)
+- `build --debug --nostart`
 
 You will most likely see "WARNING: could not create an installer" when building.
 You can ignore this if you don't plan to create the setup installer yourself. 
