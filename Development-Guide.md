@@ -19,7 +19,7 @@ Try to have the Python scripts folder on PATH (see if you can use the command `p
  - Use the command `where python` and copy the path to the directory of `python.exe`. For me this was `C:\Users\maste\AppData\Local\Programs\Python\Python36\`.
  - Open up File Explorer -> Ctrl + L -> Ctrl + V -> Enter -> Go into `Scripts` -> Win + R -> Enter `rundll32 sysdm.cpl,EditEnvironmentVariables` -> Click PATH for User or System variables and then Edit... -> Go back to File Explorer -> Ctrl + L -> Ctrl + C -> Click New for `Edit environment variable` -> Paste the path into the entry -> Press OK.
 
-
+- If not on Windows, use `python3 build.py` instead of `build`
 - `build` (builds an MC executable and auto-launch it after the build process is complete)
 - `build --debug` (this runs MC as if its a console application)
 - `build --nostart` (this disabled the launching of MC after the build process is complete)
