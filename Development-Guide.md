@@ -1,4 +1,4 @@
-Music Caster was made using Python. [Python 3.6.8](https://www.python.org/ftp/python/3.6.8/) (if on Windows click "Windows x86-64 executable installer") is what I use but any version greater than or equal to 3.6.8 will work.
+Music Caster was made using Python. [Python 3.6.8](https://www.python.org/ftp/python/3.6.8/) (if on Windows click "Windows x86-64 executable installer") is what I use but any version greater than or equal to 3.6 will work.
 
 ## Python Installation
 If you are installing Python for the first time, make sure that
