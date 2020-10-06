@@ -5,7 +5,7 @@ Usage: "Music Caster" [--queue] [paths [paths ...]]
 Music Caster
 
 positional arguments:
-  paths        list of files/dirs/playlist names to play/queue
+  paths        list of files/dirs/playlists to play/queue
 
 optional arguments:
   --queue, -q  supplied paths provided to queue
