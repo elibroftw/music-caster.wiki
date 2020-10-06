@@ -9,7 +9,8 @@ positional arguments:
   paths        list of files/dirs/playlists to play/queue
 
 optional arguments:
-  --queue, -q  supplied paths provided to queue
+  --queue, -q  supplied paths are queued
+  --update, -u  allow updating
 ```
 ## Example
 ```
