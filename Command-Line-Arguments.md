@@ -12,5 +12,5 @@ optional arguments:
 ```
 ## Example
 ```
-"Music Caster.exe" -q "C:\Users\maste\Music" "E:\Music\Adam K & Soha - Twilight.mp3" "favorite tracks"
+"Music Caster.exe" -q "C:\Users\maste\Music" "E:\Music\Adam K & Soha - Twilight.mp3" "favourite tracks"
 ```
