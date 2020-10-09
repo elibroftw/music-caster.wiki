@@ -11,6 +11,7 @@ positional arguments:
 optional arguments:
   --queue, -q  supplied paths are queued
   --update, -u  allow updating
+  --exit, -x    exits any existing instance (including self)
 ```
 ## Example
 ```
