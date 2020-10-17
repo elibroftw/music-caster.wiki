@@ -17,16 +17,13 @@ After installation, check if these two options were selected by going to the ter
 6. If you want to run the program you enter `python music_caster.py`.
 
 ## Building
-Try to have the Python scripts folder on PATH (see if you can use the command `pyinstaller`)
-- This is not a big deal as the build script will use the path to pyinstaller.exe instead
- - Use the command `where python` and copy the path to the directory of `python.exe`. For me this was `C:\Users\maste\AppData\Local\Programs\Python\Python36\`.
- - Open up File Explorer -> Ctrl + L -> Ctrl + V -> Enter -> Go into `Scripts` -> Win + R -> Enter `rundll32 sysdm.cpl,EditEnvironmentVariables` -> Click PATH for User or System variables and then Edit... -> Go back to File Explorer -> Ctrl + L -> Ctrl + C -> Click New for `Edit environment variable` -> Paste the path into the entry -> Press OK.
-
-- If not on Windows, use `python3 build.py` instead of `build`
-- `build` (builds an MC executable and auto-launch it after the build process is complete)
-- `build --debug` (this runs MC as if its a console application)
-- `build --nostart` (this disabled the launching of MC after the build process is complete)
-- `build --debug --nostart`
+- Try to have the Python scripts folder on PATH
+  - Use the command `where python` and copy the path to the directory of `python.exe`.
+  - For me, this was `C:\Users\maste\AppData\Local\Programs\Python\Python36\`.
+  - Open up File Explorer -> Ctrl + L -> Ctrl + V -> Enter -> Go into `Scripts` -> Win + R -> Enter `rundll32 sysdm.cpl,EditEnvironmentVariables` -> Click PATH for User or System variables and then Edit... -> Go back to File Explorer -> Ctrl + L -> Ctrl + C -> Click New for `Edit environment variable` -> Paste the path into the entry -> Press OK.
+- Use `build` in the terminal (CMD) to build Music Caster, a portable version and packaged into a setup.exe
+If not on Windows, use `python3 build.py` instead of `build`
+On first, build supply the --install flag to ensure all dependencies are installed/upgraded.
 
 You will most likely see "WARNING: could not create an installer" when building.
 You can ignore this if you don't plan to create the setup installer yourself.
