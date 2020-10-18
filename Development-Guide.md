@@ -11,10 +11,10 @@ After installation, check if these two options were selected by going to the ter
 ## Setting up 
 1. Clone this repository using `git`, a git GUI, or you can download the [master branch](https://github.com/elibroftw/music-caster/archive/master.zip). If you did the latter, you will need to unzip it.
 2. Go into the `music-caster` directory.
-3. Open up a command prompt within this directory. The way I do this on Windows is `Ctrl + L` -> `wt` -> Enter. Use `cmd` if you don't have [Windows Terminal](https://www.microsoft.com/en-us/p/windows-terminal/9n0dx20hk701#activetab=pivot:overviewtab) installed.
-4. Enter the command `pip install -r requirements.txt`.
-5. [FUTURE] Install the correct PyAudio library from here (https://www.lfd.uci.edu/~gohlke/pythonlibs/)
-6. If you want to run the program you enter `python music_caster.py`.
+3. Open up a command prompt within this directory. The way I do this on Windows is `Ctrl + L` -> `wt` -> Enter. Use `cmd` if you don't have [Windows Terminal](https://www.microsoft.com/en-us/p/windows-terminal/9n0dx20hk701#activetab=pivot:overviewtab) installed
+5. Use `pip install -r requirements.txt` to install most of the dependencies
+4. Install the other two dependencies with either `python build --install` or manually installing the wheels located in `build_files`
+6. If you want to run the program you use `python music_caster.py`
 
 ## Building
 - Try to have the Python scripts folder on PATH
