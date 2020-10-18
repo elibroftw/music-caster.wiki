@@ -1,4 +1,5 @@
-This page contains some definitions that users may find confusing.
+This page exists to provide some clarity and definitions for options that can be found in the settings tab.
+Also listed on this document are some settings fields that can only be changed in `settings.json`.
 ## Populate Queue on Startup
 Shuffle queues the music files in the music folders you have selected when Music Caster starts.
 
@@ -17,7 +18,7 @@ If a cover.png, cover.jpg, or cover.jpeg exists in the same folder as the file b
 ## Show Track Number
 Shows the track number of files in the queue (e.g. [1] Artist - Title) and for the current track playing (e.g. 3. Artist - Title).
 
-# Settings.json
+# `Settings.json`
 In addition to the settings that can be changed in the window, there are some that can be modified in the settings.json file for finer control.
 
 ## Theme [Experimental]
