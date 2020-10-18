@@ -1,6 +1,6 @@
 ## Usage
 When command-line arguments are used, Music Caster does not check for updates and so will not update. This is to ensure that when you use command-line arguments you get what you want and won't have to wait for an update to complete.
-```
+```bash
 Usage: "Music Caster" [--queue] [paths [paths ...]]
 
 Music Caster
@@ -14,6 +14,6 @@ optional arguments:
   --exit, -x    exits any existing instance (including self)
 ```
 ## Example
-```
+```bash
 "Music Caster.exe" -q "C:\Users\maste\Music" "E:\Music\Adam K & Soha - Twilight.mp3" "my playlist"
 ```
