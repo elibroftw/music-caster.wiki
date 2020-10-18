@@ -1,6 +1,6 @@
-Music Caster was made using Python 3.8 32-bit (older versions used Python 3.6 64-bit). [Python Downloads](https://www.python.org/downloads/).
+Music Caster was made using Python 3.8 32-bit. [Python Downloads](https://www.python.org/downloads/).
 
-This document is outdated and is not guaranteed to work.
+This document may be outdated and is not guaranteed to work.
 
 ## Python Installation
 If you are installing Python for the first time, make sure that
