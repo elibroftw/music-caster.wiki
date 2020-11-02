@@ -12,8 +12,7 @@ After installation, check if these two options were selected by going to the ter
 1. Clone this repository or download the [master branch](https://github.com/elibroftw/music-caster/archive/master.zip) and extract.
 2. Go into the `music-caster` directory.
 3. Open up a command prompt within this directory. The way I do this on Windows is `Ctrl + L` -> `wt` -> Enter. Type `cmd` instead of `wt` if you don't have [Windows Terminal](https://www.microsoft.com/en-us/p/windows-terminal/9n0dx20hk701#activetab=pivot:overviewtab) installed.
-5. Use `pip install -r requirements.txt` to install most of the dependencies
-4. Install the other two dependencies with either `python build --install` or manually installing the wheels located in `build_files`
+5. Use `build --dry` to the dependencies
 6. If you want to run the program you use `python music_caster.py`
 
 ## Building
