@@ -1,7 +1,6 @@
 Welcome to the Music Caster wiki!
 Music Caster is a highly worked upon modern music player, the main selling point is its ability to play music on your Google Home, Chromecast, etc.
 
-I started working on this software in July 2019 and we have more than 1000+ unique users so far (October 2020) with minimal marketing and awareness.
-I wanted to know where my users were from so I made a script to plot their locations on a world map (July 2020).
+I started working on Music Caster in July 2019 and presently we have more than 1400+ unique users (January 2021) with minimal marketing and awareness. Here is a map where everyone is from (Country wise).
 
-![Music Caster Users Map](https://i.imgur.com/d6oIael.jpg)
+![Music Caster Users Map](https://lh3.googleusercontent.com/amPSkLC0cnnR4z0JqaqJEZwwMZIylMvk0I2FhQLQXwgU2a1FL74zLUrthM3Exj2-cDP5ZeLsOv4FTikij_OSMht1usifDwCmTfCFQbE-JUvKPagotzbRyhyFYPekQ5VRtIjBmzJIh4Lf0r4Kk_dSV1k8NB-Pl38jdoejGvIXTNYwMXLYf5ax_X62cj2cVEYRPq6kDTA42myp-kMuVBYpcHxj_4254JjVBpgPKGrn1fUo9iBYYwmN4obLU2NMPbUJ-SMyjOUiXG71SSswR7Toh9F19e8pbS4QoFrYMHajQ-G7xPRa8fcxqg32gIhjxUntpO0lElSizhFyD6fZky3TI9HEouPv2AJ_SuBaGhhIGskDpDLRIPovnjKwUi3eUbEDMR0Esoq3gWoYCjfb0UedQ2FYNdSCaGZb1ggeNp6uV9wqZvF5VuFviXp_NTvwxlWzPr8dmBBci2BEorcIPaPoe1b8L_4kOw2Byis1juZzrKXtgaa2xfa39QJuwMLNpYjy3GYCFnvnIb6RjGJfUFkR2knDp8jYaPogOtto31jOT5fghA-t5qgEetGXBE6WXAkcXET-Z5lU2zdhBGlIvM3GNBZW96CXKgamioKuqY6Stb4lBAuInJFosS1WbfoIkAweM9K2ad8vn8mJLblITYKkbOYzZ71XGC4_7q__9J68Av5PvQP2IQNJ6nfxcKUk=w1206-h602-no)
