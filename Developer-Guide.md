@@ -1,4 +1,5 @@
 Music Caster was made using Python 3.8 32-bit. [Python Downloads](https://www.python.org/downloads/).
+If you want to build the Updater.exe that's found in Portable.zip, you'll need Visual Studio 2019 with MSBuild 16+.
 
 This document may be outdated and is not guaranteed to work.
 
