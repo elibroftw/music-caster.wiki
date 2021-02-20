@@ -29,3 +29,16 @@ In cases where the port 2001 is already being used, Music Caster will keep tryin
 
 **GET `/?is_api&shuffle`**
 - toggles shuffle for playlists
+
+**GET `/now-playing/`**
+- gets metadata of currently track, volume, and the current playing status
+
+**GET/POST `/exit/`**
+- stop any playing track and exit
+
+**GET /refresh-devices/**
+- scan for Chromecasts on the network
+
+**GET/POST /timer/**
+- GET the current timer
+- POST `{'cancel', minutes, 'HH:MM'}`
