@@ -31,8 +31,8 @@ This changes the appearance of the native GUI.
     }
 ```
 ## Track Format
-Format how tracks in the queue will show up using "&trck" for track number, "&title" for title, "&artist" for artist.
-"&album" not supported yet.
+Format how tracks in the queue will show up using `&trck` for track number, `&title` for title, `&artist` for artist.
+`&album` not supported yet.
 ```json
 "track_format": "&artist - &title"
 ```
