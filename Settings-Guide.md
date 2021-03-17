@@ -21,6 +21,13 @@ Shows the track number of files in the queue (e.g. [1] Artist - Title) and for t
 # `Settings.json`
 In addition to the settings that can be changed in the window, there are some that can be modified in the settings.json file for finer control.
 
+## Track Format
+Format how tracks in the queue will show up using `&trck` for track number, `&title` for title, `&artist` for artist.
+`&album` not supported yet.
+```json
+"track_format": "&artist - &title"
+```
+
 ## Theme [Experimental]
 This changes the appearance of the native GUI.
 ```json
@@ -29,10 +36,4 @@ This changes the appearance of the native GUI.
         "background": "#121212",
         "text": "#d7d7d7"
     }
-```
-## Track Format
-Format how tracks in the queue will show up using `&trck` for track number, `&title` for title, `&artist` for artist.
-`&album` not supported yet.
-```json
-"track_format": "&artist - &title"
 ```
