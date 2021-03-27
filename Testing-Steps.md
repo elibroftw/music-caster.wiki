@@ -20,9 +20,7 @@ This testing process tests very important features that would make the program u
     * Locate track and close opened explorer window
     * Stop
   * Select File(s)
-    * Play File(s) and select 1 file
-    * Queue File(s) and select more than 2 files
-    * Play File(s) Next and click cancel
+    * Play File(s) and select some files
   * Playlists
     * Play playlist from menu
   * Folders
@@ -39,8 +37,9 @@ This testing process tests very important features that would make the program u
     * Enter 5 for timer (do this twice)
     * Cancel timer (once from tray, once from GUI)
   * Click Queue tab
-  * Queue some files
-  * Play track in middle of the queue
+  * Click Play File(s) Next and press cancel
+  * Click Play Folder(s) Next and select a folder with some files
+  * Play a track that is in middle of the queue
   * Clear the queue
   * Click the play button
   * GUI music controls
