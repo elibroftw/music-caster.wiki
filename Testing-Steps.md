@@ -33,7 +33,8 @@ This testing process tests very important features that would make the program u
     * Click stop from controls
   * Refresh Library
   * Refresh Devices
-  * Click set timer
+* GUI
+  * Click set timer (from tray)
     * Cycle timer options and stop at stop playback
     * Enter 5 for timer (do this twice)
     * Cancel timer (once from tray, once from GUI)
