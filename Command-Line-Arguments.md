@@ -6,14 +6,17 @@ Usage: "Music Caster" [--queue] [paths [paths ...]]
 Music Caster
 
 positional arguments:
-  paths        list of files/dirs/playlists to play/queue
+  uris                  list of files/dirs/playlists/urls to play/queue
 
 optional arguments:
-  --queue, -q  supplied paths are queued
-  --update, -u  allow updating
-  --exit, -x    exits any existing instance (including self)
+  -h, --help            show this help message and exit
+  --debug, -d           allows > 1 instance + no info sent
+  --queue, -q           supplied paths are queued
+  --update, -u          allow updating
+  --exit, -x            exits any existing instance (including self)
+  --version, -v         returns the version
 ```
 ## Example
 ```bash
-"Music Caster.exe" -q "C:\Users\maste\Music" "E:\Music\Adam K & Soha - Twilight.mp3" "my playlist"
+"Music Caster.exe" -q "C:\Users\maste\Music" "E:\Music\Adam K & Soha - Twilight.mp3" "favourite playlist"
 ```
