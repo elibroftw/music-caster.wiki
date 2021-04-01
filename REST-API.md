@@ -33,6 +33,12 @@ In cases where the port 2001 is already being used, Music Caster will keep tryin
 **GET `/now-playing/`**
 - gets metadata of currently track, volume, and the current playing status
 
+**POST `/play/`**
+- play or queue files/folders/urls/playlists
+- `json = {'uris': ['file_path', 'folder_path', 'url', 'playlist_name']}`
+- `json = {'uri': 'file_path/folder_path/url/playlist_name', 'queue': true}`
+- `DEFAULTS:` `queue: false`
+
 **GET/POST `/exit/`**
 - stop any playing track and exit
 
