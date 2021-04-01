@@ -4,7 +4,8 @@ In cases where the port 2001 is already being used, Music Caster will keep tryin
 
 **GET `/running/`**
 - this method is useful for verifying Music Caster is running on the port you assumed it was running on
-- in your script, check if Music Caster is a running process and then iterate the port number starting from 2001 to find the correct port
+- `tip` check if Music Caster is a `live process` before iterating port numbers [2001, 2010] and and trying to call the API
+- `returns` `true`
 
 **GET `/?is_api&play`**
 - the `is_api` flag is used to return API messages. If you don't supply it, you will get redirected to `/` instead of receiving a API response
@@ -31,7 +32,7 @@ In cases where the port 2001 is already being used, Music Caster will keep tryin
 - toggles shuffle for playlists
 
 **GET `/now-playing/`**
-- gets metadata of currently track, volume, and the current playing status
+- returns the metadata of the current track, volume, and the playing status
 
 **POST `/play/`**
 - play or queue files/folders/urls/playlists
@@ -40,7 +41,7 @@ In cases where the port 2001 is already being used, Music Caster will keep tryin
 - `DEFAULTS:` `queue: false`
 
 **GET/POST `/exit/`**
-- stop any playing track and exit
+- stop playing and exit
 
 **GET `/refresh-devices/`**
 - scan for Chromecasts on the network
