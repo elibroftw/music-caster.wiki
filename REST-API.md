@@ -48,4 +48,4 @@ In cases where the port 2001 is already being used, Music Caster will keep tryin
 
 **GET/POST `/timer/`**
 - `GET` the current timer
-- `POST` `{'cancel', minutes, 'HH:MM'}`
+- `POST` `possible_args = 'cancel', minutes, 'HH:MM'`
