@@ -7,10 +7,10 @@ In cases where the port 2001 is already being used, Music Caster will keep tryin
 - in your script, check if Music Caster is a running process and then iterate the port number starting from 2001 to find the correct port
 
 **GET `/?is_api&play`**
-- The `is_api` flag is used to return API messages. If you don't supply it, you'll get the entire HTML page as if you were on a browser.
-- tries to resume playback,
-- if resume is not possible, tries to play first track in queue,
-- if there is no tracks in the main queue, library is shuffled and then played
+- the `is_api` flag is used to return API messages. If you don't supply it, you will get redirected to `/` instead of receiving a API response
+- if paused, resume playback.
+- else if tracks are in the queue, play the first item (index 0).
+- else if there are no tracks in the queue, library is shuffled and played (if any tracks were queued).
 
 **GET `/?is_api&pause`**
 - pauses the player
