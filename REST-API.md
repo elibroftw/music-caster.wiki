@@ -42,9 +42,9 @@ In cases where the port 2001 is already being used, Music Caster will keep tryin
 **GET/POST `/exit/`**
 - stop any playing track and exit
 
-**GET /refresh-devices/**
+**GET `/refresh-devices/`**
 - scan for Chromecasts on the network
 
-**GET/POST /timer/**
+**GET/POST `/timer/`**
 - GET the current timer
 - POST `{'cancel', minutes, 'HH:MM'}`
