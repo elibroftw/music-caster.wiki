@@ -31,8 +31,9 @@ In cases where the port 2001 is already being used, Music Caster will keep tryin
 **GET `/?is_api&shuffle`**
 - toggles shuffle for playlists
 
-**GET `/now-playing/`**
-- returns the metadata of the current track, volume, and the playing status
+**GET `/status/`**
+- returns the state of Music Caster. Used to auto reload the Web GUI.
+- `{'artist': '', 'title': '', 'track_number': '', 'album': '', 'lang': '', 'volume': 10, 'queue_length': 0}`
 
 **POST `/play/`**
 - play or queue files/folders/urls/playlists
