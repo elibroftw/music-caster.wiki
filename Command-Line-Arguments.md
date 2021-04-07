@@ -1,6 +1,6 @@
 ## Usage
 When command-line arguments are used, Music Caster does not check for updates and so will not update. This is to ensure that when you use command-line arguments you get what you want and won't have to wait for an update to complete.
-```bash
+```
 Usage: "Music Caster" [--queue] [paths [paths ...]]
 
 Music Caster
@@ -12,7 +12,7 @@ optional arguments:
   -h, --help            show this help message and exit
   --debug, -d           allows > 1 instance + no info sent
   --queue, -q           supplied paths are queued
-  --update, -u          allow updating even if command line arguments are passed
+  --update, -u          allow auto-update even if command line arguments are passed and settings['auto_update'] = False
   --exit, -x            exits any existing instance (including self)
   --version, -v         returns the version
 ```
