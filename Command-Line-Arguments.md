@@ -12,7 +12,7 @@ optional arguments:
   -h, --help            show this help message and exit
   --debug, -d           allows > 1 instance + no info sent
   --queue, -q           supplied paths are queued
-  --update, -u          allow auto-update even if command line arguments are passed and settings['auto_update'] = False
+  --update, -u          ignore auto-update setting and command line argument auto-update prevention
   --exit, -x            exits any existing instance (including self)
   --version, -v         returns the version
 ```
