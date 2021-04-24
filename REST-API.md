@@ -7,28 +7,33 @@ In cases where the port 2001 is already being used, Music Caster will keep tryin
 - `tip` check if Music Caster is a `live process` before iterating port numbers [2001, 2010] and and trying to call the API
 - `returns` `true`
 
-**GET `/?is_api&play`**
+**POST `?activate`**
+- activates the main window
+
+**POST `?play`**
 - the `is_api` flag is used to return API messages. If you don't supply it, you will get redirected to `/` instead of receiving a API response
 - if paused, resume playback.
 - else if tracks are in the queue, play the first item (index 0).
 - else if there are no tracks in the queue, library is shuffled and played (if any tracks were queued).
 
-**GET `/?is_api&pause`**
+**POST `?pause`**
 - pauses the player
 
-**GET `/?is_api&next`**
-- try to play the next track
+**POST `?next&times=1`**
+- try to skip track $times times
+- add `&ignore_timestamps` to ignore chapter traversing behaviour
 - return value does not indicate success
 
-**GET `/?is_api&prev`**
-- try to play the previous track
+**PSOT `?prev&times=1`**
+- try to go to the previous track $times times
+- add `&ignore_timestamps` to ignore chapter traversing behaviour
 - return value does not indicate success
 
-**GET `/?is_api&repeat`**
+**POST `?repeat`**
 - cycles repeat
 - repeat states include: `off`, `one` (repeat current track), and `all` (plays queue on repeat)
 
-**GET `/?is_api&shuffle`**
+**POST `?shuffle`**
 - toggles shuffle for playlists
 
 **GET `/state/`**
@@ -41,7 +46,7 @@ In cases where the port 2001 is already being used, Music Caster will keep tryin
 - `json = {'uri': 'file_path/folder_path/url/playlist_name', 'queue': true}`
 - `DEFAULTS:` `queue: false`
 
-**GET/POST `/exit/`**
+**POST `/exit/`**
 - stop playing and exit
 
 **GET `/refresh-devices/`**
