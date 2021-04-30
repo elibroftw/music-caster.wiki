@@ -22,7 +22,6 @@ After installation, check if these two options were selected by going to the ter
   - For me, this was `C:\Users\maste\AppData\Local\Programs\Python\Python36\`.
   - Open up File Explorer -> Ctrl + L -> Ctrl + V -> Enter -> Go into `Scripts` -> Win + R -> Enter `rundll32 sysdm.cpl,EditEnvironmentVariables` -> Click PATH for User or System variables and then Edit... -> Go back to File Explorer -> Ctrl + L -> Ctrl + C -> Click New for `Edit environment variable` -> Paste the path into the entry -> Press OK.
 - Use `build` in the terminal (CMD) to build Music Caster, a portable version and packaged into a setup.exe
-If not on Windows, use `python3 build.py` instead of `build`
 On first, build supply the --install flag to ensure all dependencies are installed/upgraded.
 
 You will most likely see "WARNING: could not create an installer" when building.
