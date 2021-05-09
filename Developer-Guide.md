@@ -7,6 +7,7 @@ This document may be outdated and is not guaranteed to work.
 If you are installing Python for the first time, make sure that
 1. Python is added to PATH (it'll be a checkbox in the installer)
 2. `pip` is installed
+
 After installation, check if these two options were selected by going to the terminal (CMD on Windows) and first enter the command `pip` and then `python test`. If you get any "is not recognized" errors, you did not install Python correctly and should try again (you'll have to go to Add or Remove Programs and click modify under Python 3.x.y).
 
 ## Setting up 
