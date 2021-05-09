@@ -18,12 +18,7 @@ After installation, check if these two options were selected by going to the ter
 6. If you want to run the program you can use `py music_caster.py`
 
 ## Building
-- Try to have the Python scripts folder on PATH
-  - Use the command `where python` and copy the path to the directory of `python.exe`.
-  - For me, this was `C:\Users\maste\AppData\Local\Programs\Python\Python36\`.
-  - Open up File Explorer -> Ctrl + L -> Ctrl + V -> Enter -> Go into `Scripts` -> Win + R -> Enter `rundll32 sysdm.cpl,EditEnvironmentVariables` -> Click PATH for User or System variables and then Edit... -> Go back to File Explorer -> Ctrl + L -> Ctrl + C -> Click New for `Edit environment variable` -> Paste the path into the entry -> Press OK.
 - Use `build` in the terminal (CMD) to build Music Caster, a portable version and packaged into a setup.exe
-On first, build supply the --install flag to ensure all dependencies are installed/upgraded.
 
 You will most likely see "WARNING: could not create an installer" when building.
 You can ignore this if you don't plan to create the setup installer yourself.
