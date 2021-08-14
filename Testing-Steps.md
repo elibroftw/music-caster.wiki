@@ -1,4 +1,4 @@
-This testing process tests very important features that would make the program unusable.
+This process tests very important features that would make the program unusable.
 * Run the build script
 * Run Music Caster.exe found in `dist/Music Caster`
 * Open main GUI (left click tray icon)
