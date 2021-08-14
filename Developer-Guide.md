@@ -22,4 +22,4 @@ After installation, check if these two options were selected by going to the ter
 
 You will most likely see "WARNING: could not create an installer" when building.
 You can ignore this if you don't plan to create the setup installer yourself.
-If you do want to create the setup installer, you will need to install [Inno Setup](https://jrsoftware.org/isdl.php) and make sure that the installation folder is added to PATH before building again.
+If you do want to create the setup installer, you will need to install [Inno Setup](https://jrsoftware.org/isdl.php) and make sure that its installation folder is added to PATH before building again.
