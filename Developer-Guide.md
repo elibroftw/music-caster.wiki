@@ -18,7 +18,7 @@ After installation, check if these two options were selected by going to the ter
 6. If you want to run the program you can use `py music_caster.py`
 
 ## Building
-- Use `build` in the terminal (CMD) to build Music Caster, a portable version, and a setup.exe
+- Use `build` in the terminal (CMD) to build Music Caster, a portable version, and an Installed (setup.exe)
 
 You will most likely see "WARNING: could not create an installer" when building.
 You can ignore this if you don't plan to create the setup installer yourself.
