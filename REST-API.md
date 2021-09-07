@@ -2,7 +2,7 @@ This is some of the REST API that you can call to control music caster.
 The default API endpoint is [http://localhost:2001/](http://localhost:2001).
 In cases where the port 2001 is already being used, Music Caster will keep trying to bind to the next highest port (e.g. 2002, 2003, etc.).
 
-If you want to interact with Music Caster running on another device on the network, take a look at (music-caster.html)[https://github.com/elibroftw/website/blob/master/templates/music_caster.html#L140] for an example of how to find a Music Caster server. I'm sure there's smarter ways to discover devices on the network but this is a brute force method that works for me. 
+If you want to interact with Music Caster running on another device on the network, take a look at [music-caster.html](https://github.com/elibroftw/website/blob/master/templates/music_caster.html#L140) for an example of how to find a Music Caster server. I'm sure there's smarter ways to discover devices on the network but this is a brute force method that works for me. 
 
 **GET `/running/`**
 - this method is useful for verifying Music Caster is running on the port you assumed it was running on
