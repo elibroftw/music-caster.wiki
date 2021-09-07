@@ -38,7 +38,7 @@ If the URL does not have `&is_api`, you will get redirected to `/` instead of re
 - repeat states include: `off`, `one` (repeat current track), and `all` (plays queue on repeat)
 
 **POST `?shuffle`**
-- toggles shuffle for playlists
+- toggles shuffle
 
 **GET `/state/`**
 - returns the state of Music Caster. Used to auto-refresh the Web GUI.
