@@ -54,7 +54,7 @@ If the URL does not have `&is_api`, you will get redirected to `/` instead of re
 - stop playing and exit
 
 **GET `/refresh-devices/`**
-- scan for Chromecasts on the network
+- tells Music Caster to scan for Chromecasts on the network
 
 **GET/POST `/timer/`**
 - `GET` the current timer
