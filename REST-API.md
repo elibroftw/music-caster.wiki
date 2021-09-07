@@ -10,7 +10,7 @@ If you want to interact with Music Caster running on another device on the netwo
 - `returns` `true`
 
 **POST `?activate`**
-- activates the main window
+- activates the native GUI
 
 **POST `?play`**
 - the `is_api` flag is used to return API messages. If you don't supply it, you will get redirected to `/` instead of receiving a API response
