@@ -12,11 +12,11 @@ If you want to interact with Music Caster running on another device on the netwo
 **POST `?activate`**
 - activates the native GUI
 
-**POST `change-device`**
+**POST `/change-device/`**
 - `{device_index: deviceIndex}`
 - selects device at deviceIndex
 
-**GET `devices`**
+**GET `/devices/`**
 - Future
 - get all selactable devices in order
 
