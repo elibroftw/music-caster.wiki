@@ -16,7 +16,7 @@ If you want to interact with Music Caster running on another device on the netwo
 - `{device_index: deviceIndex}`
 - selects device at deviceIndex
 
-**GET `devices`
+**GET `devices`**
 - Future
 - get all selactable devices in order
 
