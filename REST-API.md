@@ -14,11 +14,10 @@ If you want to interact with Music Caster running on another device on the netwo
 
 **POST `/change-device/`**
 - `{device_index: deviceIndex}`
-- selects device at deviceIndex
+- selects device at deviceIndex >= 0
 
 **GET `/devices/`**
-- Future
-- get all selectable devices in order
+- get all selectable devices with indices
 
 For all the below methods, supply `&is_api` to get return API messages.
 If the URL does not have `&is_api`, you will get redirected to `/` instead of receiving an API response.
