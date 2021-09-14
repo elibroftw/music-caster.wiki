@@ -13,9 +13,14 @@ optional arguments:
   --debug, -d           allows > 1 instance + no info sent
   --queue, -q           paths are queued
   --playnext, -n        paths are added to next up
+  --urlprotocol, -p     launched using uri protocol
   --update, -u          allow updating
   --exit, -x            exits any existing instance (including self)
+  --minimized, -m       start minimized to tray
   --version, -v         returns the version
+  --resume-playback, -r
+                        play if tracks in queue
+  --start-playing       resume or shuffle play all
 ```
 ## Example
 ```bash
