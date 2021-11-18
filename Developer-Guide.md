@@ -1,4 +1,4 @@
-Music Caster was made using Python 3.8 32-bit. [Python Downloads](https://www.python.org/downloads/).
+Although Music Caster was made using [Python 3.8 32-bit](https://www.python.org/downloads/), the goal is to update to and use Python 3.10 64-bit.
 If you want to build the Updater.exe that's found in Portable.zip, you'll need [Visual Studio 2019](https://visualstudio.microsoft.com/vs/) that includes the MSBuild called in the build process.
 
 This document may be outdated and is not guaranteed to work.
