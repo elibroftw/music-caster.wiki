@@ -16,7 +16,8 @@ After installation, check if these two options were selected by going to the ter
 1. Clone this repository or download the [master branch](https://github.com/elibroftw/music-caster/archive/master.zip) and extract.
 2. Go into the `music-caster` directory.
 3. Open up a command prompt within this directory. The way I do this on Windows is `Ctrl + L` -> `wt` -> Enter. Type `cmd` instead of `wt` if you don't have [Windows Terminal](https://www.microsoft.com/en-us/p/windows-terminal/9n0dx20hk701#activetab=pivot:overviewtab) installed.
-5. Use `build --dry` to install the dependencies
+4. Use `cd src && pip install -r requirements.txt --force` to install the dependencies
+5. Use `build --dry` to check for any import errors
 6. If you want to run the program you can use `py music_caster.py`
 
 ## Building
@@ -25,3 +26,8 @@ After installation, check if these two options were selected by going to the ter
 You will most likely see "WARNING: could not create an installer" when building.
 You can ignore this if you don't plan to create the setup installer yourself.
 If you do want to create the setup installer, you will need to install [Inno Setup](https://jrsoftware.org/isdl.php) and make sure that its installation folder is added to PATH before building again.
+
+## Trouble Shooting
+- PyInstaller issues? Uninstall Python, remove Python folder from both `Appdata/Local/Python` and `Appdata/Roaming/Python`, and install Python again.
+- 3.10 issue 1: https://github.com/pyinstaller/pyinstaller/issues/3777#issuecomment-859506043
+- 3.10.0 issue: https://github.com/pyinstaller/pyinstaller/issues/6301#issuecomment-974491206
