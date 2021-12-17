@@ -1,7 +1,7 @@
-Although Music Caster was made using [Python 3.8 32-bit](https://www.python.org/downloads/), the goal is to update to and use Python 3.10 64-bit.
-If you want to build the Updater.exe that's found in Portable.zip, you'll need [Visual Studio 2019](https://visualstudio.microsoft.com/vs/) that includes the MSBuild called in the build process.
+Although Music Caster was made using [Python 3.10.1 64-bit](https://www.python.org/downloads/release/python-3101/).
+If you want to build the Updater.exe that's found in Portable.zip, you'll need to install golang. 
 
-Something important to note is that Chromecasts do not support IPv6.
+If you want to build the 32-bit version, you'll need Python 3.8 32-bit and [Visual Studio 2019+](https://visualstudio.microsoft.com/vs/) which includes the MSBuild called in the build process.
 
 This document may be outdated and is not guaranteed to work.
 
@@ -28,6 +28,12 @@ You can ignore this if you don't plan to create the setup installer yourself.
 If you do want to create the setup installer, you will need to install [Inno Setup](https://jrsoftware.org/isdl.php) and make sure that its installation folder is added to PATH before building again.
 
 ## Trouble Shooting
-- PyInstaller issues? Uninstall Python, remove Python folder from both `Appdata/Local/Python` and `Appdata/Roaming/Python`, and install Python again.
+- PyInstaller issues?
+  1. `pip freeze > uninstall.txt`
+  2. Run this command twice: `pip uninstall -r uninstall.txt`
+  3. `pip install requirements.txt --user`
+  4. Delete `uninstall.txt`
 - 3.10 issue 1: https://github.com/pyinstaller/pyinstaller/issues/3777#issuecomment-859506043
 - 3.10.0 issue: https://github.com/pyinstaller/pyinstaller/issues/6301#issuecomment-974491206
+
+Something important to note is that Chromecasts do not support IPv6.
