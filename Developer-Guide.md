@@ -16,16 +16,15 @@ After installation, check if these two options were selected by opening a new te
 1. Clone this repository or download the [master branch](https://github.com/elibroftw/music-caster/archive/master.zip) and extract.
 2. Go into the `music-caster` directory.
 3. Open up a command prompt within this directory. The way I do this on Windows is `Ctrl + L` -> `wt` -> `<<Enter>>`. Type `cmd` instead of `wt` if you don't have [Windows Terminal](https://www.microsoft.com/p/windows-terminal/9n0dx20hk701) installed.
-4. Use `cd src && pip install -r requirements.txt --force` to install the dependencies
-5. Use `build --dry` to check for any import errors
-6. If you want to run the program you can use `py music_caster.py`
+4. Install dependencies by running either `build --dry` or `cd src && pip install -r requirements.txt --user`
+5. To run the program with Python, you can use `py music_caster.py`. Supply `-m` or set `DEBUG: true` in `settings.json` if you don't want the GUI to open up on every run.
 
 ## Building
-- Use `build` in the terminal (CMD) to build Music Caster, a portable version, and an installer (setup.exe)
+- Use `build --no-install` in the terminal (CMD) to build Music Caster, a portable version, and an installer (setup.exe)
 
 You will most likely see "WARNING: could not create an installer" when building.
 You can ignore this if you don't plan to create the setup installer yourself.
-If you do want to create the setup installer, you will need to install [Inno Setup](https://jrsoftware.org/isdl.php) and make sure that its installation folder is added to PATH before building again.
+If you want to create the setup installer, you will need to install [Inno Setup](https://jrsoftware.org/isdl.php) and make sure that its installation folder is added to PATH before building again (will need to restart the terminal you were using).
 
 ## Trouble Shooting
 - PyInstaller issues?
