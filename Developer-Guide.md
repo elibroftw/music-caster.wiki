@@ -24,7 +24,7 @@ After installation, check if these two options were selected by opening a new te
 
 You will most likely see "WARNING: could not create an installer" when building.
 You can ignore this if you don't plan to create the setup installer yourself.
-If you want to create the setup installer, you will need to install [Inno Setup](https://jrsoftware.org/isdl.php) and make sure that its installation folder is added to PATH before building again (will need to restart the terminal you were using).
+If you want to create the setup installer, you will need to install [Inno Setup](https://jrsoftware.org/isdl.php) and make sure that its installation folder is added to PATH before building again (will need to restart the terminal or IDE you were using).
 
 ## Trouble Shooting
 - PyInstaller issues?
