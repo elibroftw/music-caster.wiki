@@ -20,7 +20,7 @@ After installation, check if these two options were selected by opening a new te
 5. To run the program with Python, you can use `py music_caster.py`. Supply `-m` or set `DEBUG: true` in `settings.json` if you don't want the GUI to open up on every run.
 
 ## Building
-- Use `build --no-install` in the terminal (CMD) to build Music Caster, a portable version, and an installer (setup.exe)
+- Use `./build.cmd --no-install` in the terminal (pwsh/cmd) to build Music Caster, a portable version, and an installer (setup.exe)
 
 You will most likely see "WARNING: could not create an installer" when building.
 You can ignore this if you don't plan to create the setup installer yourself.
