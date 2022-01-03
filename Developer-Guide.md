@@ -1,7 +1,7 @@
 Although Music Caster was made using [Python 3.10.1 64-bit](https://www.python.org/downloads/release/python-3101/).
 If you want to build the Updater.exe that's found in Portable.zip, you'll need to install golang. 
 
-If you want to build the 32-bit version, you'll need Python 3.8 32-bit and [Visual Studio 2019+](https://visualstudio.microsoft.com/vs/) which includes the MSBuild called in the build process.
+If you want to build the 32-bit version, you'll need Python 3.8 32-bit.
 
 This document may be outdated and is not guaranteed to work.
 
