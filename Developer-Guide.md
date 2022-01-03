@@ -32,6 +32,6 @@ If you want to create the setup installer, you will need to install [Inno Setup]
   2. Run this command twice: `pip uninstall -r uninstall.txt`
   3. `pip install requirements.txt --user`
   4. Delete `uninstall.txt`
-- 3.10.0 issue: https://github.com/pyinstaller/pyinstaller/issues/6301#issuecomment-974491206
+- 3.10.0 (not 3.10.1+) issue: https://github.com/pyinstaller/pyinstaller/issues/6301#issuecomment-974491206
 
 Something to note is that Chromecasts do not support IPv6 links.
