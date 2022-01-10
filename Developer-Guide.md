@@ -15,7 +15,7 @@ Ensure
 ```bash
 sudo add-apt-repository ppa:deadsnakes/ppa
 sudo apt-get update
-sudo apt-get install python3.10 python3.10-distutils python3-pip python3-dev libasound-dev -y
+sudo apt-get install python3.10 python3.10-tk python3.10-distutils python3-pip python3-dev libasound-dev -y
 cd src && python3.10 -m pip install -r requirements.txt
 ```
 
@@ -42,5 +42,5 @@ If you want to create the setup installer, you will need to install [Inno Setup]
   3. `pip install requirements.txt --user`
   4. Delete `uninstall.txt`
 - 3.10.0 (not 3.10.1+) issue: https://github.com/pyinstaller/pyinstaller/issues/6301#issuecomment-974491206
-
+- Use `patchelf --set-rpath ./ libvlc.so` for dynamic loading problems on Linux
 Something to note is that Chromecasts do not support IPv6 links.
