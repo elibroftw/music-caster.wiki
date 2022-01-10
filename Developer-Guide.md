@@ -15,7 +15,7 @@ Ensure
 ```bash
 sudo add-apt-repository ppa:deadsnakes/ppa
 sudo apt-get update
-sudo apt-get install python3.10 python3.10-distutils python3-pip python3-dev python3-pyaudio -y
+sudo apt-get install python3.10 python3.10-distutils python3-pip python3-dev libasound-dev -y
 cd src && python3.10 -m pip install -r requirements.txt
 ```
 
