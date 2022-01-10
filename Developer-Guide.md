@@ -10,6 +10,15 @@ If you are installing Python for the first time, make sure that
 1. Python is added to PATH (it'll be a checkbox in the installer)
 2. `pip` is installed
 
+### Ubuntu
+```bash
+sudo add-apt-repository ppa:deadsnakes/ppa
+sudo apt-get update
+sudo apt-get install python3.10 -y
+sudo apt install python3.10-distutils -y
+sudo apt install python3-pip -y
+```
+
 After installation, check if these two options were selected by opening a new terminal (`cmd` or `wt` on Windows) window and enter the command `pip` and then `python --version`. If you get any "is not recognized" errors, you did not add Python and pip to the `PATH` environment variable.
 
 ## Setting up 
