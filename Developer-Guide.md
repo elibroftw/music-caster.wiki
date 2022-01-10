@@ -18,6 +18,8 @@ sudo apt-get update
 sudo apt-get install python3.10 -y
 sudo apt install python3.10-distutils -y
 sudo apt install python3-pip -y
+sudo apt-get install python3-dev
+cd src && python3.10 -m pip install -r requirements.txt
 ```
 
 After installation, check if these two options were selected by opening a new terminal (`cmd` or `wt` on Windows) window and enter the command `pip` and then `python --version`. If you get any "is not recognized" errors, you did not add Python and pip to the `PATH` environment variable.
