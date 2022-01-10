@@ -6,8 +6,9 @@ If you want to build the 32-bit version, you'll need Python 3.8 32-bit and will 
 This document may be outdated and is not guaranteed to work.
 
 ## Python Installation
-If you are installing Python for the first time, make sure that
-1. Python is added to PATH (it'll be a checkbox in the installer)
+### Windows
+Ensure
+1. Python is added to the `PATH` environment variable (it'll be a checkbox in the installer)
 2. `pip` is installed
 
 ### Ubuntu
