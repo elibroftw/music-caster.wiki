@@ -16,6 +16,7 @@ Ensure
 sudo add-apt-repository ppa:deadsnakes/ppa
 sudo apt-get update
 sudo apt-get install python3.10 python3.10-tk python3.10-distutils python3-pip python3.10-dev libasound-dev -y
+curl -sS https://bootstrap.pypa.io/get-pip.py | python3.10
 # sudo ln -s /usr/lib/python3/dist-packages/gi/_gi.cpython-{38m,310m}-x86_64-linux-gnu.so
 cd src && python3.10 -m pip install -r requirements.txt
 ```
