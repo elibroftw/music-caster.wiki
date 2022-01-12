@@ -15,7 +15,7 @@ Ensure
 ```bash
 sudo add-apt-repository ppa:deadsnakes/ppa
 sudo apt-get update
-sudo apt-get install python3.10 python3.10-tk python3.10-distutils python3-pip python3.10-dev libappindicator3-dev -y
+sudo apt-get install python3.10 python3.10-tk python3.10-distutils python3-pip python3.10-dev gir1.2-appindicator3-0.1 -y
 curl -sS https://bootstrap.pypa.io/get-pip.py | python3.10
 # pyaudio
 sudo apt-get install libasound-dev portaudio19-dev libportaudio2 libportaudiocpp0 -y
