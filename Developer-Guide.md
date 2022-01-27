@@ -16,6 +16,8 @@ Ensure
 # pyaudio
 sudo apt-get install libasound-dev portaudio19-dev libportaudio2 libportaudiocpp0 -y
 pip install -r requirements.txt
+# if app indicator not working
+sudo apt install gir1.2-appindicator3-0.1 -y
 ```
 
 After installation, check if these two options were selected by opening a new terminal (`cmd` or `wt` on Windows) window and enter the command `pip` and then `python --version`. If you get any "is not recognized" errors, you did not add Python and pip to the `PATH` environment variable.
