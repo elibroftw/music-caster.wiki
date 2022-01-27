@@ -13,7 +13,6 @@ Ensure
 
 ### Ubuntu
 ```bash
-gir1.2-appindicator3-0.1 -y
 # pyaudio
 sudo apt-get install libasound-dev portaudio19-dev libportaudio2 libportaudiocpp0 -y
 pip install -r requirements.txt
