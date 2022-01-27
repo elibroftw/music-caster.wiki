@@ -13,14 +13,10 @@ Ensure
 
 ### Ubuntu
 ```bash
-sudo add-apt-repository ppa:deadsnakes/ppa
-sudo apt-get update
-sudo apt-get install python3.10 python3.10-tk python3.10-distutils python3-pip python3.10-dev gir1.2-appindicator3-0.1 -y
-curl -sS https://bootstrap.pypa.io/get-pip.py | python3.10
+gir1.2-appindicator3-0.1 -y
 # pyaudio
 sudo apt-get install libasound-dev portaudio19-dev libportaudio2 libportaudiocpp0 -y
-# sudo ln -s /usr/lib/python3/dist-packages/gi/_gi.cpython-{38m,310m}-x86_64-linux-gnu.so
-cd src && python3.10 -m pip install -r requirements.txt
+pip install -r requirements.txt
 ```
 
 After installation, check if these two options were selected by opening a new terminal (`cmd` or `wt` on Windows) window and enter the command `pip` and then `python --version`. If you get any "is not recognized" errors, you did not add Python and pip to the `PATH` environment variable.
