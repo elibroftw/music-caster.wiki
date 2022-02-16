@@ -1,5 +1,5 @@
 ## Usage
-When command-line arguments are used, Music Caster does not check for updates and so will not update. This is to ensure that when you use command-line arguments you get what you want and won't have to wait for an update to complete.
+When command-line arguments are used, Music Caster does not check for updates and thus will not auto-update. This ensures that using command-line arguments does what you want immediately without delays or restarts. There is an option to auto update from the command line if you value updates over responsiveness. 
 ```
 usage: "Music Caster" [-h] [--debug] [--queue] [--playnext] [--update] [--exit] [--version] [uris [uris ...]]
 
