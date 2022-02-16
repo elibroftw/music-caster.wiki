@@ -14,8 +14,8 @@ optional arguments:
   --queue, -q           paths are queued
   --playnext, -n        paths are added to next up
   --urlprotocol, -p     launched using uri protocol
-  --update, -u          allow updating
-  --exit, -x            try to exit all running instances (including self)
+  --update, -u          allow auto-updating
+  --exit, -x            exit all running instances (including self)
   --minimized, -m       start minimized to tray
   --version, -v         returns the version
   --resume-playback, -r
