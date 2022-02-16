@@ -15,7 +15,7 @@ optional arguments:
   --playnext, -n        paths are added to next up
   --urlprotocol, -p     launched using uri protocol
   --update, -u          allow updating
-  --exit, -x            exits any existing instance (including self)
+  --exit, -x            try to exit all running instances (including self)
   --minimized, -m       start minimized to tray
   --version, -v         returns the version
   --resume-playback, -r
