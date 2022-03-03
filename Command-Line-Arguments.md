@@ -5,9 +5,9 @@ When command-line arguments are used, Music Caster does not check for updates an
 By the way, since this app is Windowed, there won't be any terminal feedback. If you want feedback, use the REST API.
 
 ```
-usage: "Music Caster[.exe]" [-h] [--debug] [--start-playing] [--queue] [--playnext] [--urlprotocol] [--update]
-                            [--nupdate] [--exit] [--minimized] [--version] [--position POSITION] [--shell]
-                            [--device DEVICE]
+usage: "Music Caster[.exe]" [-h] [--debug] [--start-playing] [--queue] [--playnext] [--urlprotocol]
+                            [--update] [--nupdate] [--exit] [--minimized] [--version] [--position POSITION]   
+                            [--shell] [--device DEVICE]
                             [uris ...]
 
 Music Caster
