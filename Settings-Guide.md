@@ -1,10 +1,6 @@
 This page exists to provide some clarity and definitions for options that can be found in the settings tab.
 Also listed on this document are some settings fields that can only be changed in `settings.json`.
 
-## Exit app on GUI close
-
-When this setting is checked, whenever the user closes the GUI, the app itself exits. This setting is unchecked by default.
-
 ## Populate Queue on Startup
 
 Shuffle queues the music files in the music folders you have selected when Music Caster starts.
@@ -15,6 +11,12 @@ The next time Music Caster starts, the music queue is the same as the last time/
 
 **Overrides the previous setting.**
 
+## Reversed Play Next
+
+The next queue is the internal list (technically `deque`) that holds the tracks that have a higher priority to be played.
+By default, this setting is unchecked meaning that the _next queue_ is like a line at the grocery store.
+When checked, the _next queue_ is like a stack of papers.
+
 ## Left-Side Music Controls
 
 The controls that are currently on the right side (now playing, volume slider, scrubber) show up on the left side.
@@ -23,6 +25,10 @@ Applies to the mini-mode as well.
 ## Use Cover.* For Album Art
 
 If a cover.png, cover.jpg, or cover.jpeg exists in the same folder as the file being played, use that as the album cover instead of the files' own embedded album cover.
+
+## Exit app on GUI close
+
+When this setting is checked, whenever the user closes the GUI, the app itself exits. This setting is unchecked by default.
 
 ## Show Track Number
 
