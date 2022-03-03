@@ -9,6 +9,11 @@ Shuffle queues the music files in the music folders you have selected when Music
 
 The next time Music Caster starts, the music queue is the same as the last time/state Music Caster was running. 
 
+## Smart Queue
+
+Auto-skips tracks that have been skipped manually 3 times before 5 seconds. The counter is reset if the track is consciously selected by the user.
+It can't your mind unfortunately, so this is good for people who like to offload music selection to the player rather than choose what tracks to play every session.
+
 **Overrides the previous setting.**
 
 ## Reversed Play Next
