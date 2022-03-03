@@ -14,8 +14,8 @@ The next time Music Caster starts, the music queue is the same as the last time/
 ## Reversed Play Next
 
 The next queue is the internal list (technically `deque`) that holds the tracks that have a higher priority to be played.
-By default, this setting is unchecked meaning that the _next queue_ is like a line at the grocery store.
-When checked, the _next queue_ is like a stack of papers.
+By default, this setting is unchecked meaning that the _next queue_ is like a line at the grocery store (similar to Spotify).
+When checked, the _next queue_ is like a stack of papers (similar to behaviour on most music players).
 
 ## Left-Side Music Controls
 
