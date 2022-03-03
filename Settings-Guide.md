@@ -9,7 +9,7 @@ Shuffle queues the music files in the music folders you have selected when Music
 
 The next time Music Caster starts, the music queue is the same as the last time/state Music Caster was running. 
 
-**This settings overrides the previous setting.**
+**This settings overrides "Populate Queue on Startup"**
 
 ## Smart Queue
 
