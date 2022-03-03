@@ -1,5 +1,5 @@
-This page exists to provide some clarity and definitions for options that can be found in the settings tab.
-Also listed on this document are some settings fields that can only be changed in `settings.json`.
+This page exists to provide some clarity for some settings that can be changed in the settings tab.
+Also listed on this document are some settings fields that can only be modified in `settings.json`.
 
 ## Populate Queue on Startup
 
