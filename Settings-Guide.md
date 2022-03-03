@@ -44,7 +44,7 @@ Format how tracks in the queue will show up using `&trck` for track number, `&ti
 
 This changes the appearance of the native GUI.
 ```json
-"theme": {
+    "theme": {
         "accent": "#00bfff",
         "background": "#121212",
         "text": "#d7d7d7"
