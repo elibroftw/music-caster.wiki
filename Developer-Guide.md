@@ -1,9 +1,8 @@
-Although Music Caster was made using [Python 3.10.1 64-bit](https://www.python.org/downloads/release/python-3101/).
-If you want to build the Updater.exe that's found in Portable.zip, you'll need to install [Golang](https://go.dev/dl/). 
+This document is not guaranteed to work.
 
-If you want to build the 32-bit version, you'll need Python 3.8 32-bit and will need to use the `v4-py3.8.9-32-bit` branch.
+Music Caster is written in [Python 3.10.1+ 64-bit](https://www.python.org/downloads/). If you want to build the `Updater.exe` that's found in `Portable.zip`, you'll need to install [Golang](https://go.dev/dl/). If you want to build the installer, you will need to install [Inno Setup](https://jrsoftware.org/isdl.php). 
 
-This document may be outdated and is not guaranteed to work.
+The Windows 32-bit version is not developmentally supported, but it is possible; You will need to use [Python 3.8.X 32-bit](https://github.com/adang1345/PythonWindows#unofficial-python-installers-for-windows) and the `v4-py3.8.9-32-bit` branch.
 
 ## Python Installation
 ### Windows
@@ -12,6 +11,8 @@ Ensure
 2. `pip` is installed
 
 ### Ubuntu
+
+I don't think you need to do this anymore.
 ```bash
 # pyaudio
 sudo apt-get install libasound-dev portaudio19-dev libportaudio2 libportaudiocpp0 -y
@@ -30,18 +31,19 @@ After installation, check if these two options were selected by opening a new te
 5. To run the program with Python, you can use `py music_caster.py`. Supply `-m` or set `DEBUG: true` in `settings.json` if you don't want the GUI to open up on every run.
 
 ## Building
-- Use `./build.cmd --no-install` in the terminal (pwsh/cmd) to build Music Caster, a portable version, and an installer (setup.exe)
+
+- Use `./build.cmd --skip-tests` in the terminal to build Music Caster, a portable version, and an installer (setup.exe)
 
 You will most likely see "WARNING: could not create an installer" when building.
 You can ignore this if you don't plan to create the setup installer yourself.
-If you want to create the setup installer, you will need to install [Inno Setup](https://jrsoftware.org/isdl.php) and make sure that its installation folder is added to PATH before building again (will need to restart the terminal or IDE you were using).
+If you want to create the setup installer, you will need to install  and make sure that its installation folder is added to PATH before building again (will need to restart the terminal or IDE you were using).
 
 ## Trouble Shooting
+
 - PyInstaller issues?
   1. `pip freeze > uninstall.txt`
   2. Run this command twice: `pip uninstall -r uninstall.txt`
   3. `pip install requirements.txt --user`
   4. Delete `uninstall.txt`
-- 3.10.0 (not 3.10.1+) issue: https://github.com/pyinstaller/pyinstaller/issues/6301#issuecomment-974491206
 - Use `patchelf --set-rpath ./ libvlc.so` for dynamic loading problems on Linux
-Something to note is that Chromecasts do not support IPv6 links.
+- Something to note is that Chromecasts do not support IPv6 links.
