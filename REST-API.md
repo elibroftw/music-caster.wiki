@@ -9,7 +9,7 @@ If you want to interact with Music Caster running on another device on the netwo
 - `tip` check if Music Caster is a `live process` before iterating port numbers [2001, 2010] and and trying to call the API
 - `returns` `true`
 
-**POST `?activate`**
+**POST `/action/activate`**
 - activates the native GUI
 
 **GET `/devices/`**
@@ -19,32 +19,32 @@ If you want to interact with Music Caster running on another device on the netwo
 - `{'device_index': deviceIndex}`
 - selects device at deviceIndex >= 0
 
-For all the below methods, supply `&is_api` to get return API messages.
-If the URL does not have `&is_api`, you will get redirected to `/` instead of receiving an API response.
+For all the below methods, post requests will receive an API message/error and a GET request
+will be processed and redirected to `/` unless &is_api is supplied.
 
-**POST `?play`**
+**POST `/action/play`**
 - if paused, resume playback.
 - else if tracks are in the queue, play the first item (index 0).
 - else if there are no tracks in the queue, library is shuffled and played (if any tracks were queued).
 
-**POST `?pause`**
+**POST `/action/pause`**
 - pauses the player
 
-**POST `?next&times=1`**
+**POST `/action/next?times=1`**
 - try to skip track $times times
 - add `&ignore_timestamps` to ignore chapter traversing behaviour
 - return value does not indicate success
 
-**PSOT `?prev&times=1`**
+**PSOT `/action/prev?times=1`**
 - try to go to the previous track $times times
 - add `&ignore_timestamps` to ignore chapter traversing behaviour
 - return value does not indicate success
 
-**POST `?repeat`**
+**POST `/action/repeat`**
 - cycles repeat
 - repeat states include: `off`, `one` (repeat current track), and `all` (plays queue on repeat)
 
-**POST `?shuffle`**
+**POST `/action/shuffle`**
 - toggles shuffle
 
 **GET `/state/`**
