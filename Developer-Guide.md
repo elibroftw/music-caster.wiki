@@ -2,7 +2,7 @@ This document is not guaranteed to work.
 
 Music Caster is written in [Python 3.10.1+ 64-bit](https://www.python.org/downloads/). If you want to build the `Updater.exe` that's found in `Portable.zip`, you'll need to install [Golang](https://go.dev/dl/). If you want to build the installer, you will need to install [Inno Setup](https://jrsoftware.org/isdl.php). 
 
-Building on Windows 32-bit version is not supported but it is possible; You will need to use [Python 3.8.X 32-bit](https://github.com/adang1345/PythonWindows#unofficial-python-installers-for-windows) and the `v4-py3.8.9-32-bit` branch.
+Building on Windows 32-bit version is not supported but it is possible; You will need to use [Python 3.8.X 32-bit](https://github.com/adang1345/PythonWindows#unofficial-python-installers-for-windows) and the `v4-py3.8.9-32-bit` branch. If you want the latest features, you will need to perform a merge and solve the ensuing merge conflict yourself!
 
 ## Python Installation
 ### Windows
