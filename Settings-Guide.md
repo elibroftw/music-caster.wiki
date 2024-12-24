@@ -43,8 +43,7 @@ In addition to the settings that can be changed in the window, there are some th
 
 ## Track Format
 
-Format how tracks in the queue will show up using `&trck` for track number, `&title` for title, `&artist` for artist.
-`&album` not supported yet.
+Format how tracks in the queue will show up using `&trck` for track number, `&title` for title, `&artist` for artist. `&alb` has been supported since [v5.5.3](https://github.com/elibroftw/music-caster/commit/9bafa273cf14667d7ca437ecdae6424e47d3f106).
 ```json
 "track_format": "&artist - &title"
 ```
