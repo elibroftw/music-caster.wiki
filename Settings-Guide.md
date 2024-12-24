@@ -14,7 +14,7 @@ The next time Music Caster starts, the music queue is the same as the last time/
 ## Smart Queue
 
 Auto-skips tracks that have been skipped manually 3 times before 5 seconds. The counter is reset if the track is consciously selected by the user.
-It can't your mind unfortunately, so this is good for people who like to offload music selection to the player rather than choose what tracks to play every session.
+It can't read your mind unfortunately, so this is good for people who like to offload music selection to the player rather than choose what tracks to play every session.
 
 ## Reversed Play Next
 
