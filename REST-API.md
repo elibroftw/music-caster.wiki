@@ -35,7 +35,7 @@ will be processed and redirected to `/` unless &is_api is supplied.
 - add `&ignore_timestamps` to ignore chapter traversing behaviour
 - return value does not indicate success
 
-**PSOT `/action/prev?times=1`**
+**POST `/action/prev?times=1`**
 - try to go to the previous track $times times
 - add `&ignore_timestamps` to ignore chapter traversing behaviour
 - return value does not indicate success
