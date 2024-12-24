@@ -63,6 +63,6 @@ will be processed and redirected to `/` unless &is_api is supplied.
 **GET `/refresh-devices/`**
 - tells Music Caster to scan for Chromecasts on the network
 
-**GET/POST `/timer/`**
+**GET,POST `/timer/`**
 - `GET` the current timer
 - `POST` `possible_args = 'cancel', minutes, 'HH:MM'`
