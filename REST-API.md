@@ -53,7 +53,7 @@ will be processed and redirected to `/` unless &is_api is supplied.
 
 **POST `/play/`**
 - play or queue files/folders/urls/playlists
-- `json = {'uris': ['file_path', 'folder_path', 'url', 'playlist_name']}`
+- `json = {'uris': ['system audio', 'file_path', 'folder_path', 'url', 'playlist_name']}`
 - `json = {'uri': 'file_path/folder_path/url/playlist_name', 'queue': true}`
 - `DEFAULTS:` `queue: false`
 
