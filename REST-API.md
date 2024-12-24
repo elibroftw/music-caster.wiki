@@ -52,7 +52,7 @@ will be processed and redirected to `/` unless &is_api is supplied.
 - `{'artist': '', 'title': '', 'track_number': '', 'album': '', 'lang': '', 'volume': 10, 'queue_length': 0}`
 
 **POST `/play/`**
-- play or queue files/folders/urls/playlists
+- play or queue files/folders/urls/playlists/system audio
 - `json = {'uris': ['system audio', 'file_path', 'folder_path', 'url', 'playlist_name']}`
 - `json = {'uri': 'file_path/folder_path/url/playlist_name/systemaudio', 'queue': true}`
 - `DEFAULTS:` `queue: false`
