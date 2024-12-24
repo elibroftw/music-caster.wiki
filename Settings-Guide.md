@@ -18,13 +18,11 @@ It can't read your mind unfortunately, so this is good for people who like to of
 
 ## Reversed Play Next
 
-The next queue is the internal list (technically `deque`) that holds the tracks that have a higher priority to be played.
-By default, this setting is unchecked meaning that the _next queue_ is like a line at the grocery store (similar to Spotify).
-When checked, the _next queue_ is like a stack of papers (similar to behaviour in most music players).
+When this setting is enabled, whichever track is selected to be played next, will be played ahead of the previous track selected to be played next. By default, this setting is disabled, imitating the behaviour of Spotify. I like this personally, but most music players use the most recently selected behaviour. 
 
 ## Left-Side Music Controls
 
-The controls that are currently on the right side (now playing, volume slider, scrubber) show up on the left side.
+The controls that are by default on the right side (now playing, volume slider, scrubber) show up on the left side.
 Applies to the mini-mode as well.
 
 ## Use Cover.* For Album Art
