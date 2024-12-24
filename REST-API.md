@@ -6,8 +6,8 @@ If you want to interact with Music Caster running on another device on the netwo
 
 **GET `/running/`**
 - this method is useful for verifying Music Caster is running on the port you assumed it was running on
-- `tip` check if Music Caster is a `live process` before iterating port numbers [2001, 2010] and and trying to call the API
-- `returns` `true`
+- **TIP**: check if Music Caster is a `live process` before iterating port numbers [2001, 2010] and trying to call the API (if you want to check if Music Caster is a live process programmatically, you may find the function `is_already_running` in `shared.py` useful)
+- returns `true`
 
 **POST `/action/activate`**
 - activates the native GUI
