@@ -4,6 +4,8 @@ When command-line arguments are used, Music Caster does not check for updates an
 
 NOTE: since this app is Windowed (on Windows), there is no terminal stdout/stderr. If you want responses, use the [REST API](https://github.com/elibroftw/music-caster/wiki/REST-API).
 
+If you want to play System Audio, it must be the only URI argument.
+
 ```
 usage: "Music Caster[.exe]" [-h] [--debug] [--start-playing] [--queue] [--playnext] [--urlprotocol]
                             [--update] [--nupdate] [--exit] [--minimized] [--version] [--position POSITION]   
@@ -35,5 +37,3 @@ options:
 ```bash
 "Music Caster" -q "C:\Users\maste\Music" "E:\Music\Adam K & Soha - Twilight.mp3" "favourite playlist" -m
 ```
-
-If you want to play System Audio, it must be the only URI argument.
