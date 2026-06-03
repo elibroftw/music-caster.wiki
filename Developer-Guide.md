@@ -9,7 +9,7 @@ This document is not guaranteed to work.
 
 ### Migration Bootstrapper
 
-- Install [Windows App SDK Runtime](https://learn.microsoft.com/en-ca/windows/apps/windows-app-sdk/downloads#other-downloads)
+- Install [Windows App SDK Runtime](https://learn.microsoft.com/en-ca/windows/apps/windows-app-sdk/downloads#stable-release)
 
 ### Daemon
 
